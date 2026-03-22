@@ -1,0 +1,16 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: fileviewer-domain
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/fileviewer_db
+    username: admin
+    password: admin
+
+  kafka:
+    consumer:
+      group-id: fileviewer-group
+      auto-offset-reset: earliest

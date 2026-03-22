@@ -1,0 +1,16 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: notification-domain
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/notification_db
+    username: admin
+    password: admin
+
+  kafka:
+    consumer:
+      group-id: notification-group
+      auto-offset-reset: earliest
